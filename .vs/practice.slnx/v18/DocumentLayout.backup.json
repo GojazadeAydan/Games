@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\practice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|practice\\practice.csproj|c:\\users\\user\\desktop\\practice\\practice\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|practice\\practice.csproj|solutionrelative:practice\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|c:\\users\\user\\desktop\\practice\\service\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|solutionrelative:service\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|practice\\practice.csproj|c:\\users\\user\\desktop\\practice\\practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|practice\\practice.csproj|solutionrelative:practice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|c:\\users\\user\\desktop\\practice\\service\\services\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|solutionrelative:service\\services\\interfaces\\igameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\practice\\repository\\repositories\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\gamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|c:\\users\\user\\desktop\\practice\\service\\helpers\\enums\\gamemethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|solutionrelative:service\\helpers\\enums\\gamemethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\practice\\repository\\repositories\\interfaces\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\interfaces\\igamerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\practice\\repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9233A4E-4A47-43E0-9985-FDAFB133C754}|Domain\\Domain.csproj|c:\\users\\user\\desktop\\practice\\domain\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9233A4E-4A47-43E0-9985-FDAFB133C754}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9233A4E-4A47-43E0-9985-FDAFB133C754}|Domain\\Domain.csproj|c:\\users\\user\\desktop\\practice\\domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9233A4E-4A47-43E0-9985-FDAFB133C754}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|c:\\users\\user\\desktop\\practice\\service\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|solutionrelative:service\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\practice\\repository\\repositories\\interfaces\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|solutionrelative:repository\\repositories\\interfaces\\ibaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|c:\\users\\user\\desktop\\practice\\service\\helpers\\constants\\exceptionmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20BEB6C1-31AC-4228-AFBD-C08EC2603067}|Service\\Service.csproj|solutionrelative:service\\helpers\\constants\\exceptionmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|c:\\users\\user\\desktop\\practice\\repository\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0D7E3A6-9378-4BD5-8F03-EC04B5F1F99A}|Repository\\Repository.csproj|solutionrelative:repository\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|practice\\practice.csproj|c:\\users\\user\\desktop\\practice\\practice\\practice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{88CBA8FA-318D-42FE-98D9-61D47246972E}|practice\\practice.csproj|solutionrelative:practice\\practice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\practice\\Controllers\\GameController.cs",
+              "RelativeDocumentMoniker": "practice\\Controllers\\GameController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\practice\\Controllers\\GameController.cs*",
+              "RelativeToolTip": "practice\\Controllers\\GameController.cs*",
+              "ViewState": "AgIAAFAAAAAAAAAAAADwv3kAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:43:44.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Service\\Services\\GameService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\GameService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Service\\Services\\GameService.cs",
+              "RelativeToolTip": "Service\\Services\\GameService.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAA4wEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:42:52.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IGameService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Service\\Services\\Interfaces\\IGameService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\Interfaces\\IGameService.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Service\\Services\\Interfaces\\IGameService.cs",
+              "RelativeToolTip": "Service\\Services\\Interfaces\\IGameService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:42:43.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameMethods.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Service\\Helpers\\Enums\\GameMethods.cs",
+              "RelativeDocumentMoniker": "Service\\Helpers\\Enums\\GameMethods.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Service\\Helpers\\Enums\\GameMethods.cs",
+              "RelativeToolTip": "Service\\Helpers\\Enums\\GameMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:41:38.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExceptionMessages.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Service\\Helpers\\Constants\\ExceptionMessages.cs",
+              "RelativeDocumentMoniker": "Service\\Helpers\\Constants\\ExceptionMessages.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Service\\Helpers\\Constants\\ExceptionMessages.cs",
+              "RelativeToolTip": "Service\\Helpers\\Constants\\ExceptionMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:40:21.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Service\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Service\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Service\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Service\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:37:43.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Repositories\\GameRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\GameRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Repositories\\GameRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\GameRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwBkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:09:58.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwCkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:09:46.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGameRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Repositories\\Interfaces\\IGameRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IGameRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Repositories\\Interfaces\\IGameRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IGameRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:09:31.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IBaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
+              "RelativeToolTip": "Repository\\Repositories\\Interfaces\\IBaseRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:09:10.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Repository\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Repository\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Repository\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:08:33.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Practice.csproj",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\practice\\Practice.csproj",
+              "RelativeDocumentMoniker": "practice\\Practice.csproj",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\practice\\Practice.csproj",
+              "RelativeToolTip": "practice\\Practice.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-02T15:03:45.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Domain\\Entities\\Game.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Game.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Domain\\Entities\\Game.cs",
+              "RelativeToolTip": "Domain\\Entities\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:02:46.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\Domain\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\Domain\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "Domain\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T15:02:15.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\practice\\practice\\Program.cs",
+              "RelativeDocumentMoniker": "practice\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\practice\\practice\\Program.cs",
+              "RelativeToolTip": "practice\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T13:57:33.059Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

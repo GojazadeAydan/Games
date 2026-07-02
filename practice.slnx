@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Domain/Domain.csproj" Id="b9233a4e-4a47-43e0-9985-fdafb133c754" />
+  <Project Path="practice/practice.csproj" DisplayName="Practice" />
+  <Project Path="Repository/Repository.csproj" Id="c0d7e3a6-9378-4bd5-8f03-ec04b5f1f99a" />
+  <Project Path="Service/Service.csproj" Id="20beb6c1-31ac-4228-afbd-c08ec2603067" />
+</Solution>
